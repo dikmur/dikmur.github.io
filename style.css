@@ -1,0 +1,81 @@
+/* Daiki Miura — restrained academic typography, September 2026. */
+:root{--paper:#fff;--ink:#172638;--muted:#596674;--line:#dce2e7;--accent:#235b82;--wash:#f3f6f8;--serif:Georgia,'Times New Roman','Yu Mincho',serif;--sans:-apple-system,BlinkMacSystemFont,'Helvetica Neue','Hiragino Kaku Gothic ProN','Yu Gothic',sans-serif;--width:1180px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:2rem}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.85 var(--sans);-webkit-font-smoothing:antialiased}::selection{background:#d9e9f3}a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.23em}a:hover{color:var(--ink)}a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:5px}img{display:block;max-width:100%;height:auto}h1,h2,h3,p{margin-top:0}h1,h2,h3{font-weight:400}button{font:inherit}main{min-height:55vh}main>section{width:min(var(--width),calc(100% - 112px));margin-inline:auto}.skip-link{position:absolute;top:-100px;left:1rem;padding:.5rem 1rem;background:var(--ink);color:white;z-index:10}.skip-link:focus{top:1rem}
+/* A compact masthead leaves the page itself in focus. */
+#site-header{border-top:4px solid var(--ink)}.top-nav{max-width:var(--width);margin:auto;min-height:130px;display:flex;align-items:center;justify-content:space-between;gap:32px;border-bottom:1px solid var(--line)}.header-name{font-family:var(--serif);font-size:29px;letter-spacing:-.035em;color:var(--ink);text-decoration:none;line-height:1.2}.header-title{font-size:12px;letter-spacing:.075em;margin-top:5px;color:var(--muted)}.nav-menu{display:flex;align-items:center;gap:30px;list-style:none;margin:0;padding:0}.nav-menu a{position:relative;display:inline-block;text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.1em;padding:9px 0}.nav-menu a:hover,.nav-menu a.active{color:var(--ink)}.nav-menu a.active:after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:var(--ink)}.nav-menu .lang-switch{font-size:12px;letter-spacing:0;border-left:1px solid var(--line);padding-left:24px}
+/* Asymmetric editorial opening: large type, an unframed photograph. */
+.intro-section{padding-block:85px 90px}.intro-container{display:grid;grid-template-columns:1.3fr 1fr;align-items:center;gap:80px}.intro-text h1{font-family:var(--serif);font-size:clamp(3.5rem,6.5vw,6rem);line-height:1.06;letter-spacing:-.055em;margin-bottom:32px}.intro-text .hello{display:block;font-size:.53em;letter-spacing:-.04em;margin-bottom:14px}.hero-name{display:block}.intro-text h2{font-size:21px;line-height:1.65;max-width:28ch;margin-bottom:22px}.intro-text p{max-width:37ch;color:var(--muted);font-size:18px;line-height:1.9;margin-bottom:0}.intro-image{min-width:0}.intro-image-frame{background:var(--wash);overflow:hidden}.intro-image img{width:100%;aspect-ratio:1.16;object-fit:cover;object-position:center}.intro-image-caption{margin:14px 0 0;color:var(--muted);font-size:12px;letter-spacing:.015em}
+/* News reads as a dated index instead of a stack of cards. */
+.news-section{border-top:1px solid var(--ink);padding-block:40px 100px}.section-container{display:grid;grid-template-columns:230px minmax(0,1fr);gap:50px}.news-section h2{font-size:13px;font-weight:500;letter-spacing:.18em;padding-top:15px}.accordion-item{border-bottom:1px solid var(--line)}.accordion-header{display:flex;align-items:center;justify-content:space-between;gap:16px;cursor:pointer;list-style:none;padding:16px 0;font-size:15px;font-weight:500}.accordion-header::-webkit-details-marker{display:none}.accordion-header:hover{color:var(--accent)}.accordion-icon{font-size:23px;font-weight:300;transition:transform .2s}.accordion-item[open] .accordion-icon{transform:rotate(45deg)}.accordion-content{padding:8px 0 20px}.news-list{list-style:none;padding:0;margin:0}.news-list li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:24px;padding:17px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.9}.news-date{font-variant-numeric:tabular-nums;font-size:13px;padding-top:3px;color:var(--muted)}.news-content{overflow-wrap:anywhere}.news-content a{text-decoration:none}.news-content a:hover{text-decoration:underline}
+/* Profile and career share a calm, aligned reading grid. */
+.profile-section{padding-block:80px}.profile-container{display:grid;grid-template-columns:300px minmax(0,1fr);gap:100px;align-items:center}.profile-image img{width:100%;max-height:380px;object-fit:cover}.profile-info h1{font-family:var(--serif);font-size:52px;line-height:1.3;letter-spacing:.025em;margin-bottom:32px}.profile-info p{max-width:650px;color:var(--muted);margin-bottom:15px}.career-section{padding-bottom:90px}.career-block{display:grid;grid-template-columns:230px minmax(0,1fr);gap:50px;padding-block:34px;border-top:1px solid var(--line)}.career-block h2{font-size:20px}.career-block ul{padding:0;margin:0;list-style:none}.career-block li{padding:0 0 23px;line-height:1.9}.career-block strong{display:block;color:var(--muted);font-weight:400;font-size:13px;font-variant-numeric:tabular-nums;margin-bottom:4px}
+/* Research figures retain their full, uncropped scientific content. */
+.research{padding-block:70px 90px}.research>h1,.cv-section h1{font:400 clamp(2.8rem,5vw,4.5rem)/1.15 var(--serif);letter-spacing:-.04em;margin:0 0 65px}.highlight{display:grid;grid-template-columns:1fr 1.15fr;align-items:start;gap:80px;padding-block:50px 65px;border-top:1px solid var(--line)}.highlight-image{display:grid;gap:24px;min-width:0}.highlight-image img{width:100%;object-fit:contain}.highlight-text h3{font:400 30px/1.35 var(--serif);margin-bottom:24px}.highlight-text h3 a{color:var(--ink);text-decoration:none}.highlight-text h3 a:hover{color:var(--accent)}.highlight-text p{font-size:16px;line-height:1.95;color:var(--muted);text-indent:0!important;margin-bottom:20px}
+/* Publications form a continuous bibliography with a quiet number column. */
+.cv-section{padding-block:40px}.cv-section:first-child{padding-top:70px}.cv-section:last-child{padding-bottom:100px}.cv-section h1{margin-bottom:32px}.cv-section h2{font:400 38px/1.3 var(--serif);letter-spacing:-.03em;border-top:1px solid var(--ink);padding-top:32px;margin-bottom:32px}.cv-section h3{font-size:13px;font-weight:500;letter-spacing:.09em;text-transform:uppercase;margin:38px 0 10px;color:var(--muted)}.pub-list{counter-reset:entry;list-style:none;margin:0;padding:0}.publication,.conference{position:relative;padding:24px 0 24px 58px;border-top:1px solid var(--line);counter-increment:entry}.publication:before,.conference:before{content:counter(entry,decimal-leading-zero);position:absolute;left:0;top:27px;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}.publication p,.conference p,.award p,.grant p{margin:4px 0;font-size:15px;color:var(--muted);overflow-wrap:anywhere}.publication strong,.conference strong,.award strong,.grant strong{color:var(--ink);font-size:18px;line-height:1.7;font-weight:500}.publication a,.conference a,.award a{ text-decoration:none}.publication a:hover,.conference a:hover,.award a:hover{text-decoration:underline}.award,.grant{padding:24px 0;border-top:1px solid var(--line)}
+.site-footer{background:var(--ink);color:#e1e8ee;padding:48px 56px}.footer-container{max-width:var(--width);margin:auto;display:flex;justify-content:space-between;align-items:flex-end;gap:55px}.footer-left{max-width:790px}.footer-left p{font-size:13px;line-height:1.9;margin:0 0 8px}.footer-right{flex-shrink:0}.footer-right p{font-size:12px;color:#b5c2cf;margin:0 0 8px}
+@media(min-width:1450px){.intro-section{padding-block:105px 110px}.intro-container{gap:100px}}
+@media(max-width:1292px){.top-nav{margin-inline:56px}}
+@media(max-width:950px){.nav-menu{gap:18px}.intro-container{gap:40px}.section-container,.career-block{grid-template-columns:150px minmax(0,1fr);gap:30px}.profile-container{grid-template-columns:240px minmax(0,1fr);gap:50px}.highlight{gap:40px}.footer-container{display:block}.footer-right{margin-top:28px}}
+@media(max-width:700px){main>section{width:calc(100% - 40px)}.top-nav{margin-inline:20px;padding-block:23px 17px;min-height:0;display:block}.header-name{font-size:27px}.header-title{font-size:12px}.nav-menu{margin-top:23px;gap:0;justify-content:space-between;flex-wrap:wrap;row-gap:10px}.nav-menu a{font-size:12px;letter-spacing:.055em}.nav-menu .lang-switch{padding-left:12px}.intro-section{padding-block:49px 52px}.intro-container{grid-template-columns:1fr;gap:35px}.intro-text h1{font-size:clamp(3.1rem,12vw,5rem);margin-bottom:24px}.intro-text p{font-size:17px;max-width:42ch}.intro-text h2{font-size:19px;max-width:32ch}.intro-image{max-width:480px}.intro-image img{aspect-ratio:1.35}.news-section{padding-block:23px 60px}.section-container,.career-block{grid-template-columns:1fr;gap:10px}.news-section h2{margin-bottom:8px}.news-list li{grid-template-columns:1fr;gap:3px;padding-block:16px;font-size:16px}.news-date{font-size:13px}.accordion-header{font-size:16px}.profile-section{padding-block:45px}.profile-container{grid-template-columns:1fr;gap:32px}.profile-image{max-width:260px}.profile-info h1{font-size:40px;margin-bottom:24px}.career-block{padding-block:25px}.career-block h2{margin-bottom:16px}.career-section{padding-bottom:45px}.research{padding-block:45px}.research>h1{margin-bottom:40px;font-size:43px}.highlight{grid-template-columns:1fr;gap:30px;padding-block:30px 45px}.highlight-text{grid-row:1}.highlight-text h3{font-size:27px}.cv-section:first-child{padding-top:45px}.cv-section{padding-block:25px}.cv-section h2{font-size:32px}.publication,.conference{padding-left:34px}.publication strong,.conference strong{font-size:17px}.site-footer{padding:35px 20px}.footer-left p{font-size:13px}.footer-right p{font-size:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+@media print{#site-header,.skip-link{display:none}body{color:#000;font-size:11pt}main>section{width:100%;padding:1rem 0}.site-footer{background:white;color:black;padding:1rem 0}.footer-left p,.footer-right p{color:black}.intro-text h1{font-size:36pt}.publication,.conference,.award,.highlight{break-inside:avoid}details::details-content{content-visibility:visible}a{color:inherit}}
+
+/* A blue accent and soft light give the editorial layout more depth. */
+:root{--accent:#2368a2}
+#site-header{border-top-color:var(--accent)}
+.nav-menu a.active:after{background:var(--accent)}
+.nav-menu a{transition:color .2s ease}
+.page-index main{background:radial-gradient(ellipse 70% 480px at 85% 12%,#e6f1fa 0%,transparent 75%)}
+.intro-section{position:relative}
+.intro-text:before{content:'';display:block;width:54px;height:3px;margin-bottom:30px;background:linear-gradient(90deg,#2368a2,#6ba9c7)}
+.intro-text h1.name-japanese{font-family:'Yu Mincho','Hiragino Mincho ProN',serif;font-size:clamp(3rem,5.5vw,5rem);letter-spacing:.12em;line-height:1.4;margin-bottom:8px}
+.intro-text p.name-roman{color:var(--accent);font-size:14px;letter-spacing:.28em;margin-bottom:32px;line-height:1.8}
+.intro-text p.research-intro{max-width:27em;font-size:18px;line-height:2.1;text-wrap:pretty}
+.intro-image-frame{box-shadow:16px 16px 0 #dceaf3,0 18px 44px -24px #183f6660;transition:box-shadow .4s ease}
+.intro-image-frame:hover{box-shadow:12px 12px 0 #cfe3f1,0 24px 50px -24px #183f6680}
+.intro-image-caption{margin-top:27px}
+.news-section{border-top-color:#7dabc9}
+.news-section h2{color:var(--accent)}
+.accordion-header{transition:color .2s,background-color .2s}
+.accordion-header:hover{background-color:#edf5fa}
+.accordion-item[open] .year-title{color:var(--accent)}
+.site-footer{background:linear-gradient(115deg,#172638,#193d59)}
+@media(prefers-reduced-motion:no-preference){
+ .intro-text{animation:arrive .7s ease-out both}
+ .intro-image{animation:arrive .85s .1s ease-out both}
+ @keyframes arrive{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+}
+@media(max-width:700px){
+ .intro-text h1.name-japanese{font-size:clamp(2.6rem,11vw,4rem);letter-spacing:.1em}
+ .intro-text p.name-roman{margin-bottom:24px}
+ .intro-text p.research-intro{font-size:17px}
+ .intro-image-frame{box-shadow:8px 8px 0 #dceaf3,0 18px 44px -24px #183f6660}
+ .intro-image-frame:hover{box-shadow:8px 8px 0 #cfe3f1}
+ .intro-image-caption{margin-top:20px}
+}
+@media print{.page-index main{background:none}.intro-image-frame{box-shadow:none}.site-footer{background:white}}
+
+/* Restore the original interaction language with a consistent blue accent. */
+.nav-menu a{padding:.4rem .8rem;border-radius:6px;transition:background-color .3s ease,color .3s ease}
+.nav-menu a.active:after{left:.8rem;right:.8rem}
+.nav-menu a:hover{background-color:rgba(35,104,162,.1);color:var(--accent)}
+.nav-menu a.active:hover{background-color:transparent;color:var(--ink)}
+.accordion-header{transition:background-color .3s cubic-bezier(.4,0,.2,1),transform .3s cubic-bezier(.4,0,.2,1)}
+.accordion-header:hover{background:#f8f9fa;color:inherit;transform:translateX(5px)}
+.intro-image-frame:hover{box-shadow:16px 16px 0 #dceaf3,0 18px 44px -24px #183f6660}
+@media(max-width:700px){
+ .nav-menu a{padding:.4rem .45rem}
+ .nav-menu a.active:after{left:.45rem;right:.45rem}
+ .intro-image-frame:hover{box-shadow:8px 8px 0 #dceaf3,0 18px 44px -24px #183f6660}
+}
+@media print{.intro-image-frame:hover{box-shadow:none}}
+
+.research-figure{margin:0}
+.research-figure figcaption{margin-top:12px;font-size:14px;line-height:1.8;color:var(--muted)}
+.highlight-text .research-reference{font-size:14px;margin-top:26px}
+
+.profile-photo-credit{font-size:.875rem;color:var(--muted);margin-top:.5rem}
+
+/* Keep the CV PDF action aligned with the page heading. */
+.cv-heading{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-bottom:32px}.cv-heading h1{margin-bottom:0}.cv-pdf-link{display:inline-flex;align-items:center;min-height:44px;padding:9px 18px;border:1px solid var(--accent);border-radius:3px;font-size:14px;white-space:nowrap;text-decoration:none;color:var(--accent)}.cv-pdf-link:hover{background:var(--accent);color:white}@media(max-width:700px){.cv-heading{align-items:flex-start;flex-direction:column;gap:18px}}@media print{.cv-pdf-link{display:none}}
